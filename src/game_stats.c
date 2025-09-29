@@ -19,9 +19,6 @@ uint64_t game_stats_handle_frame_end(GameStats *s) {
     s->frame_counter++;
 
     if (t > s->last_ticks + 1000) {
-        if (s->fps) {
-            SDL_Log("FPS: %ld", s->fps);
-        }
         s->fps = s->frame_counter;
         s->frame_counter = 0;
         s->last_ticks = t;

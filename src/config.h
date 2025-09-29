@@ -7,8 +7,27 @@
 
 #define WINDOW_TITLE "C_SNAKE"
 
+#define HEADER_PANEL_HEIGHT 40
+#define HEADER_ORIGIN_X 0
+#define HEADER_ORIGIN_Y 0
+
 #define TILE_LEN 32
-#define GRID_LEN 24
-#define WINDOW_LEN TILE_LEN *GRID_LEN
+#define GRID_LEN 16
+#define CELL_COUNT GRID_LEN *GRID_LEN
+
+#define GAME_GRID_LEN TILE_LEN *GRID_LEN
+#define GAME_GRID_ORIGIN_X 0
+#define GAME_GRID_ORIGIN_Y HEADER_PANEL_HEIGHT
+
+#define WINDOW_HEIGHT HEADER_PANEL_HEIGHT + GAME_GRID_LEN
+#define WINDOW_WIDTH GAME_GRID_LEN
+
+#define GAME_FONT_PATH "fonts/freesansbold.ttf"
+#define TITLE_TEXT_SIZE 16
+
+#define BG_COLOUR (SDL_Color){.r = 2, .g = 15, .b = 0, .a = 255}
+#define FG_COLOUR (SDL_Color){.r = 255, .g = 25, .b = 25, .a = 255}
+
+#define SPRITE_SHEET_PATH "images/sprite_sheet.png"
 
 #endif
